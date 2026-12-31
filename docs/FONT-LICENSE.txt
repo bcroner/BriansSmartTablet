@@ -1,0 +1,6 @@
+tablet_shell/font_data.inc is made from Inter Medium (https://github.com/rsms/inter).
+
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The license is available with a FAQ at: https://openfontlicense.org
