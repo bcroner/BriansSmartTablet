@@ -340,6 +340,7 @@ void test_windows() {
     CHECK(m.profile().mode == TabletFormFactorMode::HandheldTouch && calls == 0);
     m.set_external_display_connected(true, 3840, 2160, 60);
     CHECK(m.profile().refresh_hz == 60 && calls == 1);
+    CHECK(m.profile().width_px == 3840 && m.profile().height_px == 2160);
     m.set_magnetic_keyboard_attached(true); // the dock still wins, nothing changes
     CHECK(m.profile().mode == TabletFormFactorMode::UsbCExternalMonitor && calls == 1);
     m.set_external_display_connected(false);
