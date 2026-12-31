@@ -272,7 +272,7 @@ void TabletUi::build_studio_window(Win& w) {
         w.widgets.push_back({.r = {x + in, y + dp(8), width - 2 * in, dp(24)}, .kind = Kind::Heading, .label = k.name});
         const int   s    = service_[k.service];
         std::string what = k.what;
-        if (s == 0) what += " - not running";
+        if (s == 0) what = "Not running";
         w.widgets.push_back({.r = {x + in, y + dp(32), width - 2 * in, dp(22)}, .kind = Kind::Label, .label = what});
         // Under the text, or beside it when the window is too short for that.
         const bool beside = card < dp(108);
